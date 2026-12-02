@@ -137,3 +137,4 @@ visualize_patterns_line(party_wear_result, 'Party Wear')
 <img width="989" height="590" alt="image" src="https://github.com/user-attachments/assets/36e3aaca-e502-4e67-9d1b-649e9dacc3b6" />
 
 ### Result:
+GSP algorithm is successfully executed
