@@ -102,6 +102,7 @@ else:
  print("No frequent sequential patterns found in Party Wear.")
 ```
 ### Output:
+<img width="612" height="351" alt="Screenshot 2026-12-02 203119" src="https://github.com/user-attachments/assets/d7b218da-5318-4d71-9605-db765fe48d64" />
 
 ### Visualization:
 ```python
@@ -131,5 +132,8 @@ visualize_patterns_line(party_wear_result, 'Party Wear')
 ```
 ### Output:
 
+<img width="989" height="590" alt="image" src="https://github.com/user-attachments/assets/cc6198bb-d912-43e2-a056-60ed29f492af" />
+
+<img width="989" height="590" alt="image" src="https://github.com/user-attachments/assets/36e3aaca-e502-4e67-9d1b-649e9dacc3b6" />
 
 ### Result:
